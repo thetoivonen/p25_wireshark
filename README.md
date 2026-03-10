@@ -12,6 +12,8 @@ For example, on macOS, the plugin directory is probably `~/.local/lib/wireshark/
 
 On Windows, the plugin directory is something like `C:\Users\user1\AppData\Roaming\Wireshark\plugins` where `user1` is your Windows username.
 
+Note that the inspect.lua plugin is also required, available here: http://github.com/kikito/inspect.lua
+
 ## Sending p25 Traffic from op25 to Wireshark
 
 Assuming you have Wireshark running on the machine at 172.20.1.150, this command would start op25 using an RTL-SDR Blog v4, and forward the frames on udp port 23456.
