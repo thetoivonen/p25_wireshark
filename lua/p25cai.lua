@@ -1404,7 +1404,8 @@ end
 function byte_to_binary(byte)
     local binary = ""
     for i = 7, 0, -1 do
-        binary = binary .. ((byte & (1 << i)) > 0 and "1" or "0")
+        local bit = math.floor(byte / 2^i) % 2
+        binary = binary .. (bit == 1 and "1" or "0")
     end
     return binary
 end
